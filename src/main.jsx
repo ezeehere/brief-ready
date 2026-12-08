@@ -40,7 +40,7 @@ function loadSaved() {
 const saved = loadSaved();
 
 function Brand() {
-  return <a className="brand" href="#top" aria-label="BriefReady home"><span className="brand-icon"><FileText size={18} strokeWidth={2.1}/><i/></span><span>brief<span className="brand-light">ready</span></span></a>;
+  return <a className="brand" href="#top" aria-label="BriefReady home"><span className="brand-icon"><FileText size={18} strokeWidth={2.1}/><i/></span><span>brief<span className="brand-light">ready</span> <span className="brand-light">| Team Boori Boori</span></span></a>;
 }
 
 function Badge({ kind, children }) {
